@@ -1,0 +1,10 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+pydantic-settings>=2.3
+python-multipart>=0.0.9
+supabase>=2.5.0
+ollama>=0.3.0
+python-dotenv>=1.0.0
+rapidfuzz>=3.9
+PyJWT[crypto]>=2.8
